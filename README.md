@@ -8,13 +8,9 @@
 3. 💪 Opened PR [#3](undefined) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
 4. ❌ Closed PR [#2](undefined) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
 5. ❌ Closed PR [#1](undefined) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
-6. 💪 Opened PR [#2](undefined) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
-7. ❌ Closed PR [#12050](undefined) in [LibreELEC/LibreELEC.tv](https://github.com/LibreELEC/LibreELEC.tv)<br>
-8. 💪 Opened PR [#12050](undefined) in [LibreELEC/LibreELEC.tv](https://github.com/LibreELEC/LibreELEC.tv)<br>
-9. 💪 Opened PR [#1](undefined) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 21st, 2026, 12:52:34 AM
+Last Updated: Monday, December 21st, 2026, 6:45:58 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
