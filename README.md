@@ -4,13 +4,9 @@
 
 <!--RECENT_ACTIVITY:start-->
 1. ✌️ Released [Generic x86_64 Kernel 7.3.4 20261121121656-ea230c3](https://github.com/StancuFlorin/LibreELEC.tv/releases/tag/20261121121656-ea230c3) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
-2. 💪 Opened PR [#12053](undefined) in [LibreELEC/LibreELEC.tv](https://github.com/LibreELEC/LibreELEC.tv)<br>
-3. 💪 Opened PR [#3](undefined) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
-4. ❌ Closed PR [#2](undefined) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
-5. ❌ Closed PR [#1](undefined) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 21st, 2026, 4:31:35 PM
+Last Updated: Monday, December 21st, 2026, 11:24:12 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
