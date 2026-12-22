@@ -3,10 +3,9 @@
 ### :zap: Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ✌️ Released [Generic x86_64 Kernel 7.3.4 20261121121656-ea230c3](https://github.com/StancuFlorin/LibreELEC.tv/releases/tag/20261121121656-ea230c3) in [StancuFlorin/LibreELEC.tv](https://github.com/StancuFlorin/LibreELEC.tv)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 21st, 2026, 11:24:12 PM
+Last Updated: Tuesday, December 22nd, 2026, 4:02:12 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
